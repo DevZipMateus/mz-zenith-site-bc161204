@@ -91,9 +91,27 @@ const Services = () => {
 
         <div className="mb-12 md:mb-16 w-full">
           <h3 className="text-xl md:text-2xl font-bold mb-6 md:mb-8 text-center" style={{ color: '#24445d' }}>Produtos</h3>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8 w-full">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 lg:gap-8 w-full">
+            {/* E-book em Destaque */}
+            <a 
+              href="https://hotmart.com/pt-br/marketplace/produtos/o-coracao-financeiro-da-sua-empresa/H102180230H" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 animate-fade-in"
+            >
+              <div className="w-14 h-14 md:w-16 md:h-16 rounded-lg flex items-center justify-center mb-4 md:mb-6 transition-colors" style={{ backgroundColor: '#ffd66d', color: '#24445d' }}>
+                <BookOpen size={32} />
+              </div>
+              <h4 className="text-lg md:text-xl font-bold mb-3" style={{ color: '#24445d' }}>
+                O Coração Financeiro da Sua Empresa
+              </h4>
+              <p className="text-sm md:text-base" style={{ color: '#24445d' }}>
+                E-book completo para transformar a gestão financeira do seu negócio. Clique para adquirir!
+              </p>
+            </a>
+
             {products.map((product, index) => <div key={index} className="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 animate-fade-in" style={{
-            animationDelay: `${index * 0.1}s`
+            animationDelay: `${(index + 1) * 0.1}s`
           }}>
                 <div className="w-14 h-14 md:w-16 md:h-16 rounded-lg flex items-center justify-center mb-4 md:mb-6 transition-colors" style={{ backgroundColor: '#ffd66d', color: '#24445d' }}>
                   {product.icon}
